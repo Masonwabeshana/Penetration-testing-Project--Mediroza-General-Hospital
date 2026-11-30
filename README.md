@@ -34,7 +34,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 *Reporting*  : Proving a full technical report, including proof of concept, risk ratings, and remedial steps. 
 
 
-**Tools:** | r
+**Tools:** | (whois,dig,whatweb,nslookup,wafw00f,maltego)- for reconnaissance,
 
 
 
