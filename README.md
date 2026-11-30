@@ -91,7 +91,9 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 *wireshark Screenshots*
 
 
-![image alt]()
+![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/eadad858e88f2f14a69646082ca94c37f7a3d563/Screenshot%202026-11-30%20053237.png)
+
+
 
 
 
