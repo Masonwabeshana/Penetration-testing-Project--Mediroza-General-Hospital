@@ -42,7 +42,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 ( metasploit, SQL injection )- for exploitation, ( google hacking database) - for vulnerability assessment
 
 
-# Results
+# Result Analysis
 
 *Reconnaissance* : Information gathered
 
@@ -117,7 +117,10 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 *Google hacking database screenshot* :
 
-![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/c176de75f754ca3d8feeb8b44e93cfbe8d6b93d7/Screenshot%202026-11-30%20064620.png)
+![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/c176de75f754ca3d8feeb8b44e93cfbe8d6b93d7/Screenshot%202026-11-30%20064620.png) 
+
+
+# Discussion
 
 
 
