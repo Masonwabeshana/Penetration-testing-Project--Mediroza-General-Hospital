@@ -18,6 +18,7 @@ The assessment followed the agreed scope for milestones 1 to 5, focusing on init
 
 # Introduction
 
-Penetration testing is a simulated cyberattack used to find and exploit security weaknesses in systems, networks, applications, or physical enviroments. Importance of vulnerability management
+Penetration testing is a simulated cyberattack used to find and exploit security weaknesses in systems, networks, applications, or physical enviroments. Continuous assessment and monitoring of systems, finding vweaknesses before attackers use them is important, as there are new threats arising everyday, this is what we refer to as Vulnerability management.  
+Importance of vulnerability management
 
-In this project, we were granted written permission from the mediroza general hospital to simulate such attack. This was 
+In this project, we were granted written permission from the mediroza general hospital to simulate this attack. 
