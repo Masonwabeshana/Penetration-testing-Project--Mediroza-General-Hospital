@@ -16,9 +16,9 @@ This penetration test was conducted to assess the external security posture of M
 
 The assessment followed the agreed scope for milestones 1 to 5, focusing on initial access, data extraction, data exploiting/attacking, and the full pentest report.
 
-**Scope:**:  Identify vulnerabilities on Medirozahospital.com, exploit them to demonstrate real impact, and document all findings in a professional report.
 
-professional report.
+**Scope:**  Identify vulnerabilities on Medirozahospital.com, exploit them to demonstrate real impact, and document all findings in a professional report.
+
 
 # Introduction
 
