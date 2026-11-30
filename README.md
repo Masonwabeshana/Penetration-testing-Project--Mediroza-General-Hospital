@@ -23,11 +23,15 @@ Penetration testing is a simulated cyberattack used to find and exploit security
 Penetration testing covers five core phases; reconnaissance, scanning, vulnerability assessment, exploitation and reporting. 
 
 
-*Reconnaissance* :   Involves passive or active gathering of information on target; including domains, network layout, operating systems, applications, and accounts.
+*Reconnaissance* :  Involves passive or active gathering of information on target; including domains, network layout, operating systems, applications, and accounts.
 
-*Scanning* :   Involves finding live hosts, open ports on networks, active services and network traffic patterns.
+*Scanning* :  Involves finding live hosts, open ports on networks, active services and network traffic patterns.
 
 *Vulnerability assessment* : Analyse gathered data and scan to identify weaknesses.
+
+*Exploitation*  :  Safely attempt to exploit confirmed flaws.
+
+*Reporting*  : Proving a full technical report, including proof of concept, risk ratings, and remedial steps. 
 
 
 
