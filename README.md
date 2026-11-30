@@ -18,7 +18,7 @@ The assessment followed the agreed scope for milestones 1 to 5, focusing on init
 
 # Introduction
 
-Penetration testing is a simulated cyberattack used to find and exploit security weaknesses in systems, networks, applications, or physical enviroments. Continuous assessment and monitoring of systems, finding vweaknesses before attackers use them making sure they get fixed is important, as there are new threats arising day-by-day, this is what we refer to as Vulnerability management.  Without a structured process, a single unpatched weakness can lead to the exposure of sensitive information, financial loss, reputational damage, operational disruption, or even legal and compliance problems. 
+Penetration testing is a simulated cyberattack used to find and exploit security weaknesses in systems, networks, applications, or physical enviroments. Continuous assessment and monitoring of systems, finding weaknesses before attackers use them, making sure they get fixed is important, as there are new threats arising day-by-day, this is what we call Vulnerability management.  Without a structured process, a single unpatched weakness can lead to the exposure of sensitive information, reputational damage, operational disruption, financial loss or even lead to legal and compliance problems. 
 
 
 In this project, we were granted written permission from the mediroza general hospital to simulate this attack. 
