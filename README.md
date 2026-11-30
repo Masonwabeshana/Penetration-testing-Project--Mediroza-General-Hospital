@@ -117,6 +117,8 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 *Google hacking database screenshot* :
 
+![image alt]()
+
 
 
 
