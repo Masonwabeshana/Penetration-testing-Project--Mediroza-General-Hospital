@@ -47,7 +47,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 *Reconnaissance* : Information gathered
 
 
-*whois Screen shots* 
+*whois Screenshots* :
 
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/1248377cbf7bed8781dfb0ca2cf793dcbdbe165b/Screenshot%202026-11-30%20001922.png)
@@ -57,18 +57,22 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/a91a6cefb5ce02da1124a374775688e5d0385041/Screenshot%202026-11-30%20004045.png)
 
 
-*dig screenshot*
+*dig screenshot* :
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/c364881531463ef8d31745299b0287f9edd2c1bb/Screenshot%202026-11-30%20004531.png)
 
 
-*whatweb Screenshot*
+*whatweb Screenshot* :
 
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/631beec23d499097dc0ba35950ee80b5ee2f76b3/Screenshot%202026-11-30%20005209.png)
 
 
+*nslookup Scrrenshot*
+
+
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/5ec15eaf616126a5a2af59332fc68b3130efa18b/Screenshot%202026-11-30%20005835.png)
+
 
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/65c4bd4a96594cc42db33afe9551c676563c815f/Screenshot%202026-11-30%20010933.png)
@@ -82,18 +86,18 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 *Scanning*: What ports are opened
 
-*nmap Screenshots*
+*nmap Screenshot* :
 
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/bc384ae91ebef386877097a9504e7c78f88495f5/Screenshot%202026-11-30%20044522.png)
 
-*nikto Screenshots*
+*nikto Screenshot* :
 
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/e5ad8e0fc202ab830a1f429e3c1dc76ac6cb03d7/Screenshot%202026-11-30%20041902.png)
 
 
-*wireshark Screenshots*
+*wireshark Screenshot* :
 
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/eadad858e88f2f14a69646082ca94c37f7a3d563/Screenshot%202026-11-30%20053237.png)
