@@ -75,6 +75,12 @@ whois *Screen shots*
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/edca6eded88433f34545f20266b7b5fb46803aa8/Screenshot%202026-11-30%20034448.png)
 
 
+SCANNING
+
+nmap
+
+
+
 
 
 
