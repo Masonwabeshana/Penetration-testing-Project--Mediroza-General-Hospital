@@ -43,5 +43,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 
 
+# Information Gathered
+
 
 
