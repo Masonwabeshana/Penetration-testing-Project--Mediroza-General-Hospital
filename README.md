@@ -10,4 +10,14 @@ Penetration testing and ethical hacking
 | **Permission secured from client?** | Yes |
 | **Phases covered** | Full Pentest Reoprt |
 
-# 1. Liability Disclaimer
+#  Liability Disclaimer
+
+This penetration test was concucted to assess the external security posture of Mediroza Hospital's public website(medirozahospital.com).
+
+The assessment followed the agreed scope for milestones 1 to 5, focusing on initial access, data extraction, data exploiting/attacking, and the full pentest report.
+
+# Introduction
+
+Penetration testing is a simulated cyberattack used to find and exploit security weaknesses in systems, networks, applications, or physical enviroments. Importance of vulnerability management
+
+In this project, we were granted written permission from the mediroza general hospital to simulate such attack. This was 
