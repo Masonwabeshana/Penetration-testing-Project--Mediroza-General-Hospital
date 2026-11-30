@@ -42,8 +42,9 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 ( metasploit, SQL injection )- for exploitation, ( google hacking database) - for vulnerability assessment
 
 
+# Results
 
-# Reconnaissance : Information gathered
+RECONNAISSANCE : Information gathered
 
 
 whois *Screen shots* 
