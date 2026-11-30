@@ -25,9 +25,9 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 *Reconnaissance* :   Involves passive or active gathering of information on target; including domains, network layout, operating systems, applications, and accounts.
 
-*Scanning* :   Involves finding live hosts, open ports on network, active services and network traffic patterns.
+*Scanning* :   Involves finding live hosts, open ports on networks, active services and network traffic patterns.
 
-*Vulnerability assessment* : 
+*Vulnerability assessment* : Analyse gathered data and scan to identify weaknesses.
 
 
 
