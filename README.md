@@ -44,7 +44,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 # Results
 
-RECONNAISSANCE : Information gathered
+*Reconnaissance* : Information gathered
 
 
 *whois Screen shots* 
@@ -75,7 +75,7 @@ RECONNAISSANCE : Information gathered
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/edca6eded88433f34545f20266b7b5fb46803aa8/Screenshot%202026-11-30%20034448.png)
 
 
-SCANNING: What ports are opened
+*Scanning*: What ports are opened
 
 *nmap Screenshots*
 
