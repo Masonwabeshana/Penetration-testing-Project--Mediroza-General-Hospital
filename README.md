@@ -110,6 +110,10 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 *Exploitation* : Using vulnerabilities found
 
+*SQL injection Screenshot*
+
+![image alt]()
+
 
 
 
