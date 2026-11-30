@@ -4,10 +4,10 @@ Penetration testing and ethical hacking
 |---|---|
 | **Pentester Name (Cybersecurity Professional)** | **Masonwabe Manana** |
 | **Program/Batch** | B084-Networkwalks |
-| **Date** | 14 November 2026 |
-| **Modules completed** | W2-PM1 (Multiple Kali Tools)<br>W2-PM5 (Zenmap Scanning)<br> Pentesting Report|
-| **Client/Target** | 1. Networkwalks (written permission granted)<br>2. My own local LAN Network |
+| **Date** | 30 November 2026 |
+| **Modules completed** | W4 Black- box Pentest|
+| **Client/Target** | Mediroza General Hospital (https://medirozahospital.com)
 | **Permission secured from client?** | Yes |
-| **Phases covered** | **Phase 1:**  Footprinting & Reconnaissance<br>**Phase 2:** Network scanning with Zenmap
+| **Phases covered** | Full Pentest Reoprt |
 
 # 1. Liability Disclaimer
