@@ -110,9 +110,12 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 *Exploitation* : Using vulnerabilities found
 
-*SQL injection Screenshot*
+*SQL injection Screenshot* :
 
-![image alt]()
+![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/caab5a2bbfeca8ffc248b1d2248ac64a021f4e3a/Screenshot%202026-11-30%20060933.png)
+
+
+*Google hacking database screenshot* :
 
 
 
