@@ -43,10 +43,10 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 
 
-# Information Gathered
+# Reconnaissance : Information gathered
 
 
-*Reconnaissance* : *Screen shots* 
+whois *Screen shots* 
 
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/1248377cbf7bed8781dfb0ca2cf793dcbdbe165b/Screenshot%202026-11-30%20001922.png)
