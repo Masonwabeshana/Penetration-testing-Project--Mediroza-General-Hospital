@@ -25,7 +25,7 @@ Milestone 3: Find staff salaries and shareholder details of the hospital.
 
 Milestone 4: Write a professional penetration testing report for the client.
 
-The assessment followed the agreed scope for milestones 1 to 5, focusing on initial access, data extraction, data exploiting/attacking, and the full pentest report.
+The assessment followed the agreed scope for milestones 1 to 4, focusing on initial access, data extraction, data exploiting/attacking, and the full pentest report.
 
 
 # Introduction
