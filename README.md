@@ -58,7 +58,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 *Reconnaissance* : Information gathered
 
 
-*whois Screenshots* : The domain medirozahospital.com was registered on 14 August 2026 thorugh NameCheap. It expires on the 14 August 2027, and is hosted on NameCheap's DNS servers with DNSSEC unsigned which means no protection against spooning, an attacker given a chance can redirect the visitors to a fake copy of the site. 
+*whois Screenshots* : The domain medirozahospital.com was registered on 14 August 2026 thorugh NameCheap. It expires on the 14 August 2027, and is hosted on NameCheap's DNS servers with Domain Name System Security Extensions (DNSSEC) unsigned which means no protection against spooning, an attacker given a chance can redirect the visitors to a fake copy of the site. 
 
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/1248377cbf7bed8781dfb0ca2cf793dcbdbe165b/Screenshot%202026-11-30%20001922.png)
