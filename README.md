@@ -136,7 +136,7 @@ Medirozahospital.com was the target for this project, with IP address 199.188.20
 
 Upon analysis, the IP address for the target was exposed, with no DNSSEC. This means the server is directly reachable.
 I have discovered that the website is indeed protected by a firewall named LiteSpeed, however, this alerts the attacker which software server to attack first.  [This can be avoided by using a reverse proxy or hiding the version headers].  
-Curl displayed the robots.txt used by the website, giving attackers a nmap. The ExifTool for patient 3 pdf plainly shows where the database backup can be found, very critical for data exfiltration. This makes it so easy for attackers to exploit and break into the system; steal data, locking it for ransomeware, taking over accounts, planting a backdoor, destroying/ changing data or shutting the system all together. 
+Curl displayed the robots.txt used by the website, giving attackers a nmap. The ExifTool for patient 3 pdf plainly shows where the database backup can be found, very critical for data exfiltration. This makes it so easy for attackers to exploit and break into the system; steal data, locking it for ransomeware, taking over accounts, planting a backdoor, destroying/ changing data or shutting the system all together. Again, this may negatively impact the hospital, causing financial constraint, and a bad reputation.
 
 
 
