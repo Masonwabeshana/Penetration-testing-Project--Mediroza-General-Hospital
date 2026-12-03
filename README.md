@@ -110,14 +110,18 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/895b4107f94d54292d64d1b7fad77fb95dba57ff/Screenshot%202026-12-03%20145750.png)
 
 
-*Metadata for patient report 1* : Nothing found that could be exploited.
+*Metadata for patient1 report* : Nothing found that could be exploited.
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/5d1fcdb70189840eb25b8b9c6080c001752caff2/metadata%20for%20report1.png)
 
-*Metadata for patient report 2* : Nothing found that could be exploited
+*Metadata for patient2 report* : Nothing found that could be exploited
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/7cae6919f68dbf83c1a85450e8fe57896f84bdd0/metadata%20for%20report2.png)
 
+
+*Metadata for patient3 report*
+
+![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/d96606d2c5e925f2ac3b13ccc279e678c4f6307d/metadata%20for%20report3.png)
 
 # Discussion
 
