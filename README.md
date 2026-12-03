@@ -15,7 +15,15 @@ Penetration testing and ethical hacking
 This penetration test was conducted to assess the external security posture of Mediroza Hospital's public website(medirozahospital.com). A written permission to conduct this cyberattack was granted by the Mediroza general hospital. 
 
 
-**Scope:**  Identify vulnerabilities on Medirozahospital.com, exploit them to demonstrate real impact, and document all findings in a professional report.
+**Scope:**  Identify vulnerabilities on Medirozahospital.com, exploit them to demonstrate real impact, and document all findings in a professional report, all in the following manner;
+
+Milestone 1: Attack the website and retrieve 3 confidential patient pdf reports. 
+
+Milestone 2: Crack the encryption on all 3 retrieved files.
+
+Milestone 3: Find staff salaries and shareholder details of the hospital.
+
+Milestone 4: Write a professional penetration testing report for the client.
 
 The assessment followed the agreed scope for milestones 1 to 5, focusing on initial access, data extraction, data exploiting/attacking, and the full pentest report.
 
