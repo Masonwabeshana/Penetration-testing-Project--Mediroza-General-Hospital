@@ -4,7 +4,7 @@ Penetration testing and ethical hacking
 |---|---|
 | **Pentester Name (Cybersecurity Professional)** | **Masonwabe Manana** |
 | **Program** | B084-Networkwalks |
-| **Date** | 30 November 2026 |
+| **Date** | 03 December 2026 |
 | **Modules completed** | W4  Black-box Penetration test|
 | **Client** | Mediroza General Hospital (https://medirozahospital.com)
 | **Permission secured from client?** | Yes |
