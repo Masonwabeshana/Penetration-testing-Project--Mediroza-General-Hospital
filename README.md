@@ -135,8 +135,8 @@ A passive penetration test was done on medirozahospital.com. Findings are based 
 Medirozahospital.com was the target for this project, with IP address 199.188.201.16. The tools that were used during this conduct included; whois, dig, whatweb, curl, Exiftool.
 
 Upon analysis, the IP address for the target was exposed, with no DNSSEC. This means the server is directly reachable.
-We have discovered that the website is indeed protected by a firewall named LiteSpeed, however, this alerts the attacker which software server to attack first.  
-
+I have discovered that the website is indeed protected by a firewall named LiteSpeed, however, this alerts the attacker which software server to attack first.  [This can be avoided by using a reverse proxy or hiding the version headers].  
+Curl displayed the robots.txt used by the website, giving attackers a nmap. The ExifTool for patient 3 pdf plainly shows where the database backup can be found, very critical for data exfiltration. This makes it so easy for attackers to exploit and break into the system; steal data, locking it for ransomeware, taking over accounts, planting a backdoor, destroying/ changing data or shutting the system all together. 
 
 
 
