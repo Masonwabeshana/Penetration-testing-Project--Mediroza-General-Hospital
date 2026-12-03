@@ -94,7 +94,7 @@ SQL injection screenshot
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/ab20b543b779d2d3731020897eb9c8164442111a/Screenshot%202026-12-03%20124603.png)
 
 
-![image alt]()
+![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/c7d3621178c7d41f8cfcc3ae37bd6ff927dfc732/Screenshot%202026-12-03%20125551.png)
 
 
 
