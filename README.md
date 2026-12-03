@@ -130,6 +130,14 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 # Discussion and Conclusion
 
 
+A passive penetration test was done on medirozahospital.com. Findings are based on publicly available information only. Permission was granted by the Mediroza hospital to conduct this vulnerability assessment of the website. This site is not hacked yet, but it is leaking everything an attacker needs to exploit a system; the patient data, staff username,   ....(CMS) version, and the exposed database backup location.
+
+Medirozahospital.com was the target for this project, with IP address 199.188.201.16. The tools that were used during this conduct included; whois, dig, whatweb, curl, Exiftool. 
+
+
+
+
+
 
 
 
