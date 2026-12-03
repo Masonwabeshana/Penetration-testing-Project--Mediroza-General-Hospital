@@ -86,56 +86,18 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 
 
-*nslookup Screenshot* :
 
 
-![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/5ec15eaf616126a5a2af59332fc68b3130efa18b/Screenshot%202026-11-30%20005835.png)
-
-
-*wafw00f Screenshot* :
-
-
-![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/65c4bd4a96594cc42db33afe9551c676563c815f/Screenshot%202026-11-30%20010933.png)
-
-
-*maltego Screenshot* :
-
-
-![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/c82c80d5d98689e4ad96db1b5beec09d971b3f18/Screenshot%202026-11-30%20031539.png)
-
-
-![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/edca6eded88433f34545f20266b7b5fb46803aa8/Screenshot%202026-11-30%20034448.png)
 
 
 *Scanning*: What ports are opened
 
-*nmap Screenshot* :
 
-
-![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/bc384ae91ebef386877097a9504e7c78f88495f5/Screenshot%202026-11-30%20044522.png)
-
-*nikto Screenshot* :
-
-
-![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/e5ad8e0fc202ab830a1f429e3c1dc76ac6cb03d7/Screenshot%202026-11-30%20041902.png)
-
-
-*wireshark Screenshot* :
-
-
-![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/eadad858e88f2f14a69646082ca94c37f7a3d563/Screenshot%202026-11-30%20053237.png)
 
 
 *Exploitation* : Using vulnerabilities found
 
-*SQL injection Screenshot* :
 
-![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/caab5a2bbfeca8ffc248b1d2248ac64a021f4e3a/Screenshot%202026-11-30%20060933.png)
-
-
-*Google hacking database screenshot* :
-
-![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/c176de75f754ca3d8feeb8b44e93cfbe8d6b93d7/Screenshot%202026-11-30%20064620.png) 
 
 
 # Discussion
