@@ -103,7 +103,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 *Cracking password* : for patient2_report
 
 
-![image alt]()
+![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/488232319179e9699784438c313a4e6e1deffa8a/Screenshot%202026-12-03%20131932.png)
 
 
 
