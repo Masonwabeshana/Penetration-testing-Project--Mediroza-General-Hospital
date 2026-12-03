@@ -68,7 +68,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/a91a6cefb5ce02da1124a374775688e5d0385041/Screenshot%202026-11-30%20004045.png)
 
 
-*dig screenshot* :
+*dig screenshot* : The dig query for medirozahospital.com shows an IP address of 199.188.201.16 with TTL of 14400, using NameCheap's nameservers; dns1.namecheapphosting.com and dns2.namecheapphosting.com. Here, there is no proxy hiding it, meaning an attacker can target the IP directly with port scans, DDoS, or exploit scans, bypassing the website firewall. The TTL also takes long hours to update and poses as a dangerous vulnerability in cases of DNS cache poisoning, considering the unsigned DNSSEC.
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/c364881531463ef8d31745299b0287f9edd2c1bb/Screenshot%202026-11-30%20004531.png)
 
