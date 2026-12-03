@@ -119,7 +119,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/7cae6919f68dbf83c1a85450e8fe57896f84bdd0/metadata%20for%20report2.png)
 
 
-*Metadata for patient3 report*
+*Metadata for patient3 report* : Here there was an internal patient leak in the comments. This tells an attacker where to look and access the database backup, which most likely contains everything, from the whole patient database to staff logins. This is the route we will use to gain access to the database to obtain information of the shareholders and staff salaries.
 
 ![image alt](https://github.com/Masonwabeshana/Penetration-testing-Project--Mediroza-General-Hospital/blob/d96606d2c5e925f2ac3b13ccc279e678c4f6307d/metadata%20for%20report3.png)
 
