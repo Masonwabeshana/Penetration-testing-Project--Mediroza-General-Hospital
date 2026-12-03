@@ -140,6 +140,11 @@ Curl displayed the robots.txt used by the website, giving attackers a nmap. The 
 
 Pdf metadata plus database backup in /old/- is critical, as it can lead to full patient database breach and Protection of Personal Information Act (POPIA) violation. The exposed IP with no DNSSEC can be rated as medium risk, as it allows direct attack and DNS spoofing. While the server headers plus robots.txt are medium risk, since they give the attacker target information and hidden paths.
 
+I recommend that the following be done;
+Strip all metadata from PDF's before publishig. Remove BD backup from /old/immediately and delete /old/ folder. Hide real IP behind WAF / cloudfare and enable DNSSEC. Remove patient /patient/and staff/ from robots.txt. Hide server version headers and update mediroza CMS. Change or reset staff account j.malik and enforce strong passwords.
+
+
+
 
 
 
