@@ -48,7 +48,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 **Tools:** | ( whois,curl, dig, whatweb, nslookup, wafw00f, maltego)- for reconnaissance, 
 
-(  curl robots.txt)for scanning
+(  curl robots.txt) -for scanning
 
 (  SQL injection, Network hashing tool, Networkwalks password cracker, robots.txt, metadata )- for exploitation   
 
