@@ -47,6 +47,7 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 
 
 **Tools:** | ( whois,curl, dig, whatweb, nslookup, wafw00f, maltego)- for reconnaissance, ( nmap, Wireshark, nikto)- for scanning
+
 ( metasploit, SQL injection, Network hashing tool, Networkwalks password cracker, robots.txt, metadata )- for exploitation   
 ( google hacking database) - for vulnerability assessment
 
