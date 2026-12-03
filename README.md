@@ -130,15 +130,15 @@ Penetration testing covers five core phases; reconnaissance, scanning, vulnerabi
 # Discussion and Conclusion
 
 
-A passive penetration test was done on medirozahospital.com. Findings are based on publicly available information only. Permission was granted by the Mediroza hospital to conduct this vulnerability assessment of the website. This site is not hacked yet, but it is leaking everything an attacker needs to exploit a system; the patient data, staff username,   ....(CMS) version, and the exposed database backup location.
+A passive penetration test was done on medirozahospital.com. Findings are based on publicly available information only. Permission was granted by the Mediroza hospital to conduct this vulnerability assessment of the website. This site is not hacked yet, but it is leaking everything an attacker needs to exploit a system; the patient data, staff username, Content Management System (CMS) version, and the exposed database backup location.
 
 Medirozahospital.com was the target for this project, with IP address 199.188.201.16. The tools that were used during this conduct included; whois, dig, whatweb, curl, Exiftool.
 
 Upon analysis, the IP address for the target was exposed, with no DNSSEC. This means the server is directly reachable.
-I have discovered that the website is indeed protected by a firewall named LiteSpeed, however, this alerts the attacker which software server to attack first.  [This can be avoided by using a reverse proxy or hiding the version headers].  
+I have discovered that the website is indeed protected by a firewall named LiteSpeed, however, this alerts the attacker which software server to attack first. This can be avoided by using a reverse proxy or hiding the version headers.  
 Curl displayed the robots.txt used by the website, giving attackers a nmap. The ExifTool for patient 3 pdf plainly shows where the database backup can be found, very critical for data exfiltration. This makes it so easy for attackers to exploit and break into the system; steal data, locking it for ransomeware, taking over accounts, planting a backdoor, destroying/ changing data or shutting the system all together. Again, this may negatively impact the hospital, causing financial constraint, a bad reputation or can even be fined.
 
-Pdf metadata plus database backup in /old/- is critical, as it can lead to full patient database breach and.... (POPIA) violation. The exposed IP with no DNSSEC can be rated as medium risk, as it allows direct attack and DNS spoofing. While the server headers plus robots.txt are medium risk, since they give the attacker target information and hidden paths.
+Pdf metadata plus database backup in /old/- is critical, as it can lead to full patient database breach and Protection of Personal Information Act (POPIA) violation. The exposed IP with no DNSSEC can be rated as medium risk, as it allows direct attack and DNS spoofing. While the server headers plus robots.txt are medium risk, since they give the attacker target information and hidden paths.
 
 
 
